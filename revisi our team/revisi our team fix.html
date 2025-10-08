@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tim Kami</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #d47201; /* Warna judul utama */
+            margin-bottom: 45px;
+            font-size: 2.8rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+        }
+
+        /* --- Styling Dosen Pengampu (Satu Bubble) --- */
+        .dosen-bubble {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            padding: 20px 30px; /* Padding untuk membuat persegi panjang */
+            margin: 0 auto 50px auto; /* Memusatkan dan memberi jarak bawah */
+            max-width: 500px; /* Lebar maksimum */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+
+        .dosen-bubble:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .dosen-bubble h2 {
+            color: #d47201; /* Warna sama dengan h1: Anggota Kami */
+            margin: 0 0 10px 0; /* Jarak bawah dari judul 'Dosen Pengampu' */
+            font-size: 1.6rem;
+            font-weight: 700;
+        }
+
+        .dosen-bubble p {
+            color: #333; /* Warna teks isi */
+            margin: 0;
+            font-size: 1.3rem;
+            font-weight: 500;
+            line-height: 1.6; /* Untuk memberi jarak antar baris nama dosen */
+        }
+        /* --------------------------- */
+
+        /* Styling untuk setiap baris formasi */
+        .team-row {
+            display: grid;
+            gap: 30px;
+            justify-content: center;
+            margin: 0 auto 30px auto;
+        }
+
+        /* Formasi baris atas: 2 kolom */
+        .top-row {
+            grid-template-columns: repeat(2, 1fr);
+            max-width: 610px;
+        }
+
+        /* Formasi baris bawah: 3 kolom */
+        .bottom-row {
+            grid-template-columns: repeat(3, 1fr);
+            max-width: 920px;
+        }
+
+        .team-member {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            padding: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            width: 280px;
+            box-sizing: border-box;
+        }
+
+        .team-member:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 8px;
+            object-fit: cover;
+            border: 3px solid #df8600;
+            margin-bottom: 20px;
+        }
+
+        .team-member h3 {
+            margin: 0 0 8px 0;
+            font-size: 1.4rem;
+            color: #d47201;
+        }
+
+        .team-member p {
+            margin: 0;
+            font-size: 1.05rem;
+            color: #555;
+        }
+
+        /* Responsif untuk layar kecil */
+        @media (max-width: 960px) {
+            .bottom-row {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 640px) {
+            .top-row {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="dosen-bubble">
+            <h2>Dosen Pengampu</h2>
+            <p>
+                Dr. Osly Usman, M.Bus.<br>
+                Inkreswari Retno Hardini, S.Kom., M.T.
+            </p>
+        </div>
+        <h1>Anggota Kami</h1>
+
+        <div class="team-row top-row">
+            <div class="team-member">
+                <img src="image/ali.jpg" alt="Foto Ariyo">
+                <h3>Ariyo Alinugroho Singgih</h3>
+                <p>NIM: 1710623075</p>
+            </div>
+            <div class="team-member">
+                <img src="image/juan.jpg" alt="Foto Juan">
+                <h3>Juan Wody Romansa</h3>
+                <p>NIM: 1710623094</p>
+            </div>
+        </div>
+
+        <div class="team-row bottom-row">
+            <div class="team-member">
+                <img src="image/fathur.jpg" alt="Foto Fathurrahman">
+                <h3>Muhammad Fathurrahman</h3>
+                <p>NIM: 1710623091</p>
+            </div>
+            <div class="team-member">
+                <img src="image/nanda.jpg" alt="Foto Nanda">
+                <h3>Nanda Melandri</h3>
+                <p>NIM: 1710623072</p>
+            </div>
+            <div class="team-member">
+                <img src="image/robith.jpg" alt="Foto Robith">
+                <h3>Robith Ali Zain Musyafa</h3>
+                <p>NIM: 1710623027</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
